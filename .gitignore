@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Build output
+/build/
+/dist/
+
+# IDE / editor
+.vs/
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+desktop.ini
